@@ -1,0 +1,44 @@
+# dependencies
+node_modules/
+
+# env
+.env
+.env.*
+!.env.example
+
+# logs
+logs/
+*.log
+npm-debug.log*
+
+# runtime
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# coverage
+coverage/
+
+# build
+dist/
+build/
+
+# temp
+tmp/
+temp/
+
+# database local
+*.db
+*.sqlite
+
+# OS
+.DS_Store
+Thumbs.db
+
+# editors
+.vscode/
+.idea/
+
+# nodemon
+nodemon.json
